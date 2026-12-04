@@ -1,0 +1,24 @@
+{
+  "name": "sistema",
+  "version": "1.0.0",
+  "description": "![Status](https://img.shields.io/badge/status-em%20constru%C3%A7%C3%A3o-yellow) ![Node.js](https://img.shields.io/badge/Node.js-CommonJS-339933?logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-5.3.0-000000?logo=express&logoColor=white) ![EJS](https://img.shields.io/badge/EJS-7.0.2-B4CA65) ![MySQL](https://img.shields.io/badge/MySQL%20%2F%20MariaDB-mysql2-4479A1?logo=mysql&logoColor=white)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "express-session": "^1.19.0",
+    "mysql2": "^3.24.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
